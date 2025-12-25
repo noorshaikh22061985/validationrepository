@@ -1,0 +1,11 @@
+<employees>
+  <employee>
+    <id>5</id>
+    <firstName>Employee3</firstName>
+    <middleName>Employee Middle Name</middleName>
+    <lastName>Employee Last Name</lastName>
+    <salary>90000</salary>
+    <appraisalFlag>true</appraisalFlag>
+    <type>EMPLOYEE</type>
+  </employee>
+</employees>

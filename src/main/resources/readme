@@ -1,0 +1,50 @@
+./gradlew clean build --refresh-dependencies
+./gradlew clean bootRun
+./gradlew bootRun -x test
+
+
+./gradlew dependencies | findstr h2
+
+
+
+{
+  "employeeId": "123",
+  "firstName": "",
+  "lastName": "A"
+}
+
+Response : json
+{
+  "timestamp": "2025-01-01T12:00:00",
+  "status": 400,
+  "errors": {
+    "employeeId": "Employee ID must be in format EMP1234",
+    "firstName": "First name is mandatory",
+    "lastName": "size must be between 2 and 30"
+  }
+}
+
+-----------------------------------------------------------------------------------------------------------------
+
+✔ Reads TXT, CSV, XML files
+✔ Each file has 3 lines (including header)
+✔ Maps data to Employee base class
+✔ Uses Inheritance (SalesPerson extends Employee)
+✔ Persists data into H2 DB using JPA
+✔ Exposes JSON response from REST controller
+
+This is interview-ready + production-style.
+
+
+[
+  {
+    "id": 2,
+    "firstName": "Employee1",
+    "middleName": null,
+    "lastName": "Last Name",
+    "salary": 60000,
+    "appraisalFlag": false,
+    "commission": 5000
+  }
+]
+

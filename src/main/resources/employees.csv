@@ -1,0 +1,3 @@
+id,firstName,middleName,lastName,salary,appraisalFlag,type,commission
+EMP12345,Employee1,Employee1 Middle Name,Employee1 Last Name,50000,TRUE,EMPLOYEE,
+EMP12346,Employee2,,Employee2 Last Name,60000,FALSE,SALESPERSON,5000
